@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-10-21T14:48:12.188Z">
+<yml_catalog date="2026-12-18T10:30:28.789Z">
   <shop>
     <name>Столица</name>
     <company>ООО ПФО "Столица"</company>
@@ -109,7 +109,7 @@
       
         <offer id="6" available="true">
           <name>Бетон М-350</name>
-          <url>https://stolica-12.ru/beton/m350</url>
+          <url>https://stolica-12.ru/beton/</url>
           <price>8100</price>
           <currencyId>RUR</currencyId>
           <categoryId>1</categoryId>

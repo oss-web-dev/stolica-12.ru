@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Clean-param: type&category&mark&material
 
 Sitemap: https://stolica-12.ru/sitemap.xml
